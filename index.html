@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>If/Else</title>
+</head>
+<body>
+
+    <p id="uitkomst"></p>
+
+    <script>
+        let budget = 100;
+        let product = 60;
+
+        const uitkomst = document.getElementById("uitkomst");
+
+        if (budget >= product) {
+            uitkomst.textContent = "U heeft genoeg geld!";
+            uitkomst.style.color = "green";
+        } else {
+            uitkomst.textContent = "Helaas, te weinig geld";
+            uitkomst.style.color = "red";
+        }
+    </script>
+
+</body>
+</html>
